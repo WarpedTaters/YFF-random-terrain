@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cxa4c6oh7hh4c"]
+
+[ext_resource type="Script" uid="uid://cva422jax143g" path="res://Startscreen.cs" id="1_8hh42"]
+[ext_resource type="PackedScene" uid="uid://bcsymx3mio4ey" path="res://main.tscn" id="2_nrfbx"]
+
+[node name="startscreen" type="Node2D" unique_id=1520177740]
+script = ExtResource("1_8hh42")
+MainScene = ExtResource("2_nrfbx")
+
+[node name="Button" type="Button" parent="." unique_id=778547107]
+offset_left = 521.0
+offset_top = 453.0
+offset_right = 577.0
+offset_bottom = 484.0
+text = "START"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

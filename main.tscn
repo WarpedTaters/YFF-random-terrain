@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://bcsymx3mio4ey"]
+
+[ext_resource type="Script" uid="uid://cp23hv154mreu" path="res://Main.cs" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://c7hu6bl36vhce" path="res://player.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://d0gphds6acwpd" path="res://block.tscn" id="2_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://dvtw0y5klvipy" path="res://wall.png" id="4_1bvp3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7dm0k"]
+size = Vector2(1822, 95)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lquwl"]
+size = Vector2(91, 856.5)
+
+[node name="main" type="Node2D" unique_id=1236290235]
+script = ExtResource("1_h2yge")
+BlockScene = ExtResource("2_0xm2m")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=861791652]
+
+[node name="Static" type="CollisionShape2D" parent="StaticBody2D" unique_id=732606382]
+position = Vector2(577, 692.5)
+shape = SubResource("RectangleShape2D_7dm0k")
+
+[node name="player" parent="." unique_id=399569703 instance=ExtResource("1_ig7tw")]
+position = Vector2(506, 60)
+
+[node name="block" parent="." unique_id=1220908204 instance=ExtResource("2_0xm2m")]
+position = Vector2(520, 613)
+
+[node name="notmovingbody2d" type="StaticBody2D" parent="." unique_id=659141195]
+position = Vector2(-23, -22)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="notmovingbody2d" unique_id=20793735]
+position = Vector2(-384, 333)
+shape = SubResource("RectangleShape2D_lquwl")
+
+[node name="Sprite2D" type="Sprite2D" parent="notmovingbody2d" unique_id=1399888162]
+z_index = 1
+position = Vector2(-393.5, 335)
+scale = Vector2(0.8515625, 10)
+texture = ExtResource("4_1bvp3")
+
+[node name="notmovingbody2d2" type="StaticBody2D" parent="." unique_id=587427589]
+position = Vector2(144, 67)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="notmovingbody2d2" unique_id=400174091]
+position = Vector2(1414, 233.25)
+shape = SubResource("RectangleShape2D_lquwl")
+
+[node name="Sprite2D" type="Sprite2D" parent="notmovingbody2d2" unique_id=935648591]
+z_index = 1
+position = Vector2(1434, 235)
+scale = Vector2(1, 10)
+texture = ExtResource("4_1bvp3")

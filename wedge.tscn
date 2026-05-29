@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://q5xhqn7st1jg"]
+
+[ext_resource type="Texture2D" uid="uid://8sa0wlyovv17" path="res://icon.svg" id="1_l0o7c"]
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_m13fi"]
+a = Vector2(-32, -32)
+b = Vector2(84, 82)
+
+[node name="wedge" type="Node2D" unique_id=1105885382]
+scale = Vector2(0.5, 0.5)
+
+[node name="unmovingbody2d" type="StaticBody2D" parent="." unique_id=316293674]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="unmovingbody2d" unique_id=300616470]
+position = Vector2(-26, -24)
+shape = SubResource("SegmentShape2D_m13fi")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=222959717]
+texture = ExtResource("1_l0o7c")
